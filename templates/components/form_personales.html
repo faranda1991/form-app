@@ -1,0 +1,45 @@
+<!-- templates/components/form_personales.html -->
+<div class="form-section mb-4">
+
+    <div class="mb-3">
+      <input type="text" class="form-control" name="apellido" placeholder="Apellido" required>
+    </div>
+    
+    <div class="mb-3">
+      <input type="text" class="form-control" name="nombre" placeholder="Nombre" required>
+    </div>
+    
+    <div class="mb-3">
+      <input type="date" class="form-control" name="fecha_nacimiento" placeholder="Fecha de Nacimiento" required>
+    </div>
+    
+    <div class="mb-3">
+      <input type="tel" class="form-control" name="telefono" id="telefono" placeholder="Teléfono (Ej: +54 9 11 1234 5678)" required style="padding-left: 80px;">
+    </div>
+    
+    <div class="mb-3">
+      <select class="form-select" name="nacionalidad" required>
+        <option value="">Nacionalidad</option>
+        <option value="Argentina">Argentina</option>
+        <option value="Chile">Chile</option>
+        <option value="Uruguay">Uruguay</option>
+      </select>
+    </div>
+    
+    <div class="mb-3">
+      <input type="text" class="form-control" name="numero_pasaporte" placeholder="Número Pasaporte" required>
+    </div>
+    <div class="mb-3">
+      <label for="codigo_referido" class="form-label">Código Referido</label>
+      <input type="text" class="form-control" id="codigo_referido" name="codigo_referido" 
+             placeholder="Opcional" maxlength="20">
+  </div>
+    <div class="mb-3">
+      <div class="form-check mb-1">
+        <input type="checkbox" class="form-check-input" id="habilitarRUT">
+        <label class="form-check-label" for="habilitarRUT">Incluir RUT</label>
+      </div>
+      <input type="text" class="form-control" name="RUT" id="rutField" placeholder="RUT (8 dígitos)" disabled>
+    </div>
+
+</div>
